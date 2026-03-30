@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "lint": "eslint \"tests/**/*.ts\" --ext .ts",
-    "lint:fix": "eslint \"tests/**/*.ts\" --ext .ts --fix"
+    "lint:fix": "eslint \"tests/**/*.ts\" --ext .ts --fix",
+    "test": "npx playwright test --project=chromium"
   },
   "keywords": [],
   "author": "",
